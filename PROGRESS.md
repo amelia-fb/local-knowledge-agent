@@ -14,7 +14,7 @@
 - Ideas: bigger/realistic eval corpus, sqlite-vec ANN index, try llama3.2:3b and a 7B model, chunk-level vs line-level citation metric, watch-folder auto re-index.
 
 ## GitHub
-- PRIVATE repo amelia-fb/local-knowledge-agent (created and pushed 2026-12-20). Do not make public without Maya saying so.
+- PUBLIC repo amelia-fb/local-knowledge-agent (created private 2026-12-20, made public 2026-12-20 on Maya's yes; topics llm, rag, ai-agents, ollama, local-first, retrieval, evaluation, python).
 
 ## Local setup
 - Ollama installed via brew (not a login service). Start with `ollama serve`. Models in ~/.ollama/models (2.1 GB).
