@@ -44,7 +44,7 @@ class Answer:
 
 _ABSTAIN = re.compile(
     r"not in (your|the|these) notes|(notes|they) (do not|don't|does not|doesn't) (say|mention|contain|include)"
-    r"|no (information|mention|record)|(did not|didn't) say anything|i (could not|couldn't|cannot|can't) find",
+    r"|no (information|mention|record)|not (explicitly )?(stated|mentioned|specified|recorded)|(did not|didn't) say anything|i (could not|couldn't|cannot|can't) find",
     re.IGNORECASE,
 )
 

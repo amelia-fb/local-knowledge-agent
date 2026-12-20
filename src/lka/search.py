@@ -45,7 +45,8 @@ class HybridSearcher:
     def refresh(self):
         self._ids, self._mat = self.store.all_vectors()
 
-    def search(self, query: str, k: int = 5) -> list[Hit]:
+    def search(self, query: str, k: int = 5, mode: str = "hybrid") -> list[Hit]:
+        """mode: "hybrid" (default), "keyword" or "vector" (the last two for ablations)."""
         if len(self._ids) == 0:
             return []
         q = self.embedder.embed_query(query)
@@ -56,7 +57,8 @@ class HybridSearcher:
         kw_rank = {cid: r for r, (cid, _) in enumerate(self.store.keyword_search(fts_query(query), self.candidates), 1)}
 
         fused: dict[int, float] = {}
-        for ranks in (vec_rank, kw_rank):
+        used = {"hybrid": (vec_rank, kw_rank), "keyword": (kw_rank,), "vector": (vec_rank,)}[mode]
+        for ranks in used:
             for cid, r in ranks.items():
                 fused[cid] = fused.get(cid, 0.0) + 1.0 / (self.rrf_k + r)
         best = sorted(fused, key=lambda c: -fused[c])[:k]

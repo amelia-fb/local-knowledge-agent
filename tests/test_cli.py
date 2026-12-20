@@ -6,9 +6,9 @@ def test_ingest_and_status_offline(tmp_path, notes, capsys):
     db = tmp_path / "i.db"
     cli.main(["--db", str(db), "ingest", str(notes), "--embedder", "hashing"])
     out = capsys.readouterr().out
-    assert "11 added" in out
+    assert "17 added" in out
     cli.main(["--db", str(db), "status"])
-    assert "files: 11" in capsys.readouterr().out
+    assert "files: 17" in capsys.readouterr().out
 
 
 def test_ask_uses_the_agent(tmp_path, notes, capsys, monkeypatch):

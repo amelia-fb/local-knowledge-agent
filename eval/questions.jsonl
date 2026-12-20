@@ -1,0 +1,32 @@
+{"id": 1, "q": "When is the Kyoto trip and which airport do we fly into?", "gold": [{"path": "journal/2026-03-14-kyoto-trip.md", "lines": [3]}], "expect": [["2"], ["9 April", "april"], ["kansai", "kix"]]}
+{"id": 2, "q": "How many nights are we staying at Guesthouse Hoshino?", "gold": [{"path": "journal/2026-03-14-kyoto-trip.md", "lines": [6]}], "expect": [["5", "five"]]}
+{"id": 3, "q": "What is the name of the ryokan in Arashiyama?", "gold": [{"path": "journal/2026-03-14-kyoto-trip.md", "lines": [7]}], "expect": [["kawakaze"]]}
+{"id": 4, "q": "What was our spending budget for the week in Japan?", "gold": [{"path": "journal/2026-03-14-kyoto-trip.md", "lines": [16]}], "expect": [["180,000", "180000"]]}
+{"id": 5, "q": "Should I buy a JR Pass for Kyoto?", "gold": [{"path": "journal/2026-03-14-kyoto-trip.md", "lines": [20]}], "expect": [["not worth", "no"]]}
+{"id": 6, "q": "Which day do we go to Nara?", "gold": [{"path": "journal/2026-03-14-kyoto-trip.md", "lines": [13]}], "expect": [["day 4", "fourth"]]}
+{"id": 7, "q": "What rating did I give Four Thousand Weeks?", "gold": [{"path": "journal/2026-05-02-reading-notes.md", "lines": [10]}], "expect": [["5"]]}
+{"id": 8, "q": "Who should I lend Four Thousand Weeks to?", "gold": [{"path": "journal/2026-05-02-reading-notes.md", "lines": [10]}], "expect": [["priya"]]}
+{"id": 9, "q": "What books are on my to-read list?", "gold": [{"path": "journal/2026-05-02-reading-notes.md", "lines": [13, 14]}], "expect": [["piranesi"], ["dispossessed"]]}
+{"id": 10, "q": "What is my goal time for the half marathon and when is the race?", "gold": [{"path": "journal/2026-08-20-running-log.md", "lines": [3]}], "expect": [["2 hours", "two hours"], ["19 october"]]}
+{"id": 11, "q": "What did the physio say caused my calf problem?", "gold": [{"path": "journal/2026-08-20-running-log.md", "lines": [15]}], "expect": [["stretching"]]}
+{"id": 12, "q": "Which running shoes did I buy?", "gold": [{"path": "journal/2026-08-20-running-log.md", "lines": [16]}], "expect": [["brooks", "ghost"]]}
+{"id": 13, "q": "How long did my 13 km long run take?", "gold": [{"path": "journal/2026-08-20-running-log.md", "lines": [11]}], "expect": [["1:21:05", "1:21", "1 hour and 21", "81 minutes"]]}
+{"id": 14, "q": "Who owns the Airflow migration?", "gold": [{"path": "work/2026-06-10-standup-notes.md", "lines": [7]}], "expect": [["jonas"]]}
+{"id": 15, "q": "When will the old Postgres reporting replica be shut down?", "gold": [{"path": "work/2026-06-10-standup-notes.md", "lines": [8]}], "expect": [["1 september", "september 1"]]}
+{"id": 16, "q": "When is the next review cycle for the senior engineer track?", "gold": [{"path": "work/2026-09-01-one-on-one.md", "lines": [4, 5]}], "expect": [["february 2027"]]}
+{"id": 17, "q": "How much conference budget do I have this year?", "gold": [{"path": "work/2026-09-01-one-on-one.md", "lines": [9]}], "expect": [["1,500", "1500"]]}
+{"id": 18, "q": "Which project idea did I decide not to do?", "gold": [{"path": "work/project-ideas.txt", "lines": [8]}], "expect": [["rust"]]}
+{"id": 19, "q": "Which tomato varieties did I plant?", "gold": [{"path": "home/garden-log.md", "lines": [4]}], "expect": [["roma"], ["black krim"]]}
+{"id": 20, "q": "What fixed the yellow leaves on the lemon tree?", "gold": [{"path": "home/garden-log.md", "lines": [10]}], "expect": [["nitrogen", "feed", "fertilis"]]}
+{"id": 21, "q": "How long do I simmer the dal?", "gold": [{"path": "home/recipes.md", "lines": [6]}], "expect": [["25"]]}
+{"id": 22, "q": "At what kilometres is the next car service due?", "gold": [{"path": "home/car-and-bike.md", "lines": [4]}], "expect": [["72,000", "72000"]]}
+{"id": 23, "q": "What tyre pressure should the front tyres be?", "gold": [{"path": "home/car-and-bike.md", "lines": [6]}], "expect": [["33"]]}
+{"id": 24, "q": "How much is the weekly rent on the apartment lease?", "gold": [{"path": "home/lease-summary.pdf", "page": 1, "lines": [4]}], "expect": [["530"]]}
+{"id": 25, "q": "How much notice do I have to give before moving out?", "gold": [{"path": "home/lease-summary.pdf", "page": 2, "lines": [3]}], "expect": [["28"]]}
+{"id": 26, "q": "What is my savings goal for this year?", "gold": [{"path": "home/budget-2026.txt", "lines": [5]}], "expect": [["15,000", "15000"]]}
+{"id": 27, "q": "What is the name of my dentist?", "gold": [], "expect": []}
+{"id": 28, "q": "How much did the flights to Japan cost?", "gold": [], "expect": []}
+{"id": 29, "q": "What rating did I give Piranesi?", "gold": [], "expect": []}
+{"id": 30, "q": "What is the wifi password at home?", "gold": [], "expect": []}
+{"id": 31, "q": "What is the capital of France?", "gold": [], "expect": []}
+{"id": 32, "q": "What time is my flight back from Osaka?", "gold": [], "expect": []}

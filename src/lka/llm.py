@@ -26,7 +26,7 @@ class LLM(Protocol):
 
 class OllamaChat:
     def __init__(self, model: str = "qwen2.5:3b", http: OllamaHTTP | None = None,
-                 temperature: float = 0.0, num_ctx: int = 8192, max_tokens: int = 400):
+                 temperature: float = 0.0, num_ctx: int = 8192, max_tokens: int = 256):
         self.model = model
         self.http = http or OllamaHTTP()
         self.options = {"temperature": temperature, "num_ctx": num_ctx, "seed": 7,

@@ -55,7 +55,8 @@ def test_weak_retrieval_abstains_without_calling_the_model(store, embedder):
 
 
 def test_model_abstention_phrases(store, embedder):
-    for phrase in [NOT_FOUND, "Your notes don't mention a dentist.", "I couldn't find that in your notes."]:
+    for phrase in [NOT_FOUND, "Your notes don't mention a dentist.", "I couldn't find that in your notes.",
+                   "The flight cost is not explicitly stated, but the budget was 180,000 yen."]:
         agent, _ = make_agent(store, embedder, [LLMReply(phrase)])
         assert agent.ask("dentist").abstained
 

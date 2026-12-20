@@ -24,9 +24,9 @@ def test_pdf_lines_carry_page_numbers(notes):
 
 def test_reingest_is_incremental(store, notes, embedder):
     files, chunks = store.counts()
-    assert files == 11 and chunks > 20
+    assert files == 17 and chunks > 20
     again = store.ingest(notes, embedder)
-    assert again.unchanged == 11 and not again.added and again.chunks == 0
+    assert again.unchanged == 17 and not again.added and again.chunks == 0
 
     (notes / "home" / "recipes.md").write_text("# Recipes\n\nOnly toast now.\n")
     (notes / "work" / "project-ideas.txt").unlink()
