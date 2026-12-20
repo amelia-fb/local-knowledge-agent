@@ -11,7 +11,7 @@ def test_chunks_keep_headings_and_line_numbers():
     chunks = chunk_lines("trip.md", lines)
     assert [(c.start, c.end, c.heading) for c in chunks] == [(3, 3, "Trip"), (6, 7, "Trip > Money")]
     assert chunks[1].ref == "trip.md:6-7"
-    assert "[L6] - Budget 100." in chunks[1].numbered()
+    assert chunks[1].numbered().splitlines()[0] == "[trip.md:6] - Budget 100."
 
 
 def test_pdf_lines_carry_page_numbers(notes):

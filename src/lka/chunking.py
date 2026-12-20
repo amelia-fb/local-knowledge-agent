@@ -29,9 +29,10 @@ class Chunk:
         return format_ref(self.path, self.start, self.end, self.page)
 
     def numbered(self) -> str:
-        """The chunk text with a line marker on each line, for the LLM to cite."""
-        prefix = f"p{self.page} " if self.page else ""
-        return "\n".join(f"[{prefix}L{l.line}] {l.text}" for l in self.lines if l.text.strip())
+        """Each line prefixed with its own citation, so a small model can copy it."""
+        return "\n".join(
+            f"[{format_ref(self.path, l.line, None, l.page)}] {l.text}" for l in self.lines if l.text.strip()
+        )
 
 
 def format_ref(path: str, start: int, end: int | None = None, page: int | None = None) -> str:
