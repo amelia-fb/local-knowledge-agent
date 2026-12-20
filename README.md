@@ -121,7 +121,7 @@ What the numbers mean:
   3. The expected facts for Q13 now accept "1 hour and 21 minutes" as well as
      "1:21".
 - The 0.55 threshold was picked by looking at the same questions. On these
-  questions, answerable ones score between 0.62 and 0.80, and unanswerable
+  questions, answerable ones score between 0.62 and 0.83, and unanswerable
   ones between 0.52 and 0.73, so the two ranges overlap. The LLM's own "not in
   your notes" handles the overlap.
 
