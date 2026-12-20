@@ -1,0 +1,8 @@
+Project ideas
+
+1. A small CLI that warns when a CSV schema changes between two exports.
+2. Dashboard for the team's Airflow job durations, with alerts when a job is
+   twice as slow as its 30 day median.
+3. Weekend idea: a bird call classifier using the recordings from the backyard.
+
+Not doing: rewriting the billing export in Rust. Too risky for too little gain.

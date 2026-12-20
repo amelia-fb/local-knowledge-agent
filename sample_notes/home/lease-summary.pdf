@@ -1,0 +1,63 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 354 >>
+stream
+BT
+/F1 12 Tf
+16 TL
+72 740 Td
+(Apartment lease summary \(made-up\)) Tj T*
+() Tj T*
+(Address: Unit 4, 27 Wattle Street, Brunswick \(fictional\).) Tj T*
+(Lease start: 1 February 2026. Lease end: 31 January 2027.) Tj T*
+(Weekly rent: 530 AUD. Bond: 2,300 AUD held by the bond authority.) Tj T*
+(Agent: Northside Rentals, contact person Daniel Shaw.) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 349 >>
+stream
+BT
+/F1 12 Tf
+16 TL
+72 740 Td
+(Rules and reminders) Tj T*
+() Tj T*
+(Pets are allowed with written approval; we got approval for the cat.) Tj T*
+(Give 28 days notice in writing before moving out.) Tj T*
+(Routine inspection every 6 months; the next one is in March 2027.) Tj T*
+(Report repairs through the agent's online portal, not by phone.) Tj T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000000722 00000 n 
+0000000848 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1248
+%%EOF
